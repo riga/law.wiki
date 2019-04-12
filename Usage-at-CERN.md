@@ -20,8 +20,8 @@ which law
 pip install --user six luigi law
 
 # make sure to update your PATH and PYHTONPATH
-export PATH="$HOME/.local/bin"
-export PATH="$HOME/.local/lib/python2.7/site-packages"
+export PATH="$HOME/.local/bin:$PATH"
+export PYTHONPATH="$HOME/.local/lib/python2.7/site-packages:$PYTHONPATH"
 
 which luigi
 # $HOME/.local/bin/luigi
